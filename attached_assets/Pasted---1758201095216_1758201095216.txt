@@ -1,0 +1,100 @@
+ Начинаем полную синхронизацию с оптовым сайтом...
+🔄 Начинаем полную синхронизацию с оптовым сайтом... undefined
+🔐 Начинаем процедуру входа на оптовый сайт... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+1:11:17 PM [express] POST /api/wholesite/sync 200 in 1604ms :: {"success":true,"syncId":"ccc6f904-cb…
+1:11:18 PM [express] GET /api/wholesite/stats 304 in 684ms :: {"totalProducts":0,"lastSync":null,"co…
+❌ Ошибка при запуске браузера: {}
+❌ Ошибка при входе на сайт: {}
+🧹 Ресурсы Puppeteer очищены undefined
+❌ Синхронизация завершена с ошибками: [
+  'Ошибка входа: Ошибка входа: Failed to launch browser: Failed to launch the browser process!\n' +
+    '[3425:3425:0918/131117.949619:FATAL:content/browser/zygote_host/zygote_host_impl_linux.cc:132] No usable sandbox! If you are running on Ubuntu 23.10+ or another Linux distro that has disabled unprivileged user namespaces with AppArmor, see https://chromium.googlesource.com/chromium/src/+/main/docs/security/apparmor-userns-restrictions.md. Otherwise see https://chromium.googlesource.com/chromium/src/+/main/docs/linux/suid_sandbox_development.md for more information on developing with the (older) SUID sandbox. If you want to live dangerously and need an immediate workaround, you can try using --no-sandbox.\n' +
+    '[0918/131117.951198:ERROR:third_party/crashpad/crashpad/snapshot/linux/debug_rendezvous.cc:122] unexpected version 2\n' +
+    '[0918/131117.951755:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)\n' +
+    '[0918/131117.951774:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)\n' +
+    'Received signal 6\n' +
+    '#0 0x55b644be13da (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x6afa3d9)\n' +
+    '#1 0x55b648d48a04 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0xac61a03)\n' +
+    '#2 0x7efe5c638330 (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4532f)\n' +
+    '#3 0x7efe5c63827e (/usr/lib/x86_64-linux-gnu/libc.so.6+0x4527d)\n' +
+    '#4 0x7efe5c61b8ff (/usr/lib/x86_64-linux-gnu/libc.so.6+0x288fe)\n' +
+    '#5 0x55b648d40a35 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0xac59a34)\n' +
+    '#6 0x55b648d07f9d (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0xac20f9c)\n' +
+    '#7 0x55b648d07f37 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0xac20f36)\n' +
+    '#8 0x55b642e1f255 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x4d38254)\n' +
+    '#9 0x55b643983b69 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x589cb68)\n' +
+    '#10 0x55b642ef9686 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x4e12685)\n' +
+    '#11 0x55b648302834 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0xa21b833)\n' +
+    '#12 0x55b643807374 (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x5720373)\n' +
+    '#13 0x55b6438069ef (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x571f9ee)\n' +
+    '#14 0x7efe5c61d1ca (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9)\n' +
+    '#15 0x7efe5c61d28b (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a28a)\n' +
+    '#16 0x55b6451e59fa (/home/runner/.cache/puppeteer/chrome/linux-139.0.7258.138/chrome-linux64/chrome+0x70fe9f9)\n' +
+    '  r8: 000035a8000b0263  r9: 0000000000000001 r10: 0000000000000008 r11: 0000000000000246\n' +
+    ' r12: 0000000000000006 r13: 0000000000000264 r14: 0000000000000016 r15: 00007ffe62c3b4b8\n' +
+    '  di: 0000000000000d61  si: 0000000000000d61  bp: 00007ffe62c3ae30  bx: 0000000000000d61\n' +
+    '  dx: 0000000000000006  ax: 0000000000000000  cx: 00007efe5c691b2c  sp: 00007ffe62c3adf0\n' +
+    '  ip: 00007efe5c691b2c efl: 0000000000000246 cgf: 002b000000000033 erf: 0000000000000000\n' +
+    ' trp: 0000000000000000 msk: 0000000000000000 cr2: 0000000000000000\n' +
+    '[end of stack trace]\n' +
+    '\n' +
+    '\n' +
+    'TROUBLESHOOTING: https://pptr.dev/troubleshooting\n'
+]
+❌ Ошибка при синхронизации: NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:16644:13) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Character with value 0x0a must be escaped.',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: 'JSON data, line 1: ...ch browser: Failed to launch the browser process!\n' +
+    "unnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556
+let{status:W}=te;if(W===400){let H=await te.json(),Ae=new pe(H.message);for(let xe of Wc)
+                                                      ^
+
+NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:16655:11) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Expected ":", but found "}".',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: 'JSON data, line 1: {"invalid input syntax for type json"}\n' +
+    "unnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+
+Node.js v20.19.3

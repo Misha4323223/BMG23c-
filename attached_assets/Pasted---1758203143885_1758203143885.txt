@@ -1,0 +1,85 @@
+ Начинаем полную синхронизацию с оптовым сайтом...
+🔄 Начинаем полную синхронизацию с оптовым сайтом... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+1:43:31 PM [express] POST /api/wholesite/sync 200 in 689ms :: {"success":true,"syncId":"7b8223b3-939…
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+1:43:32 PM [express] GET /api/wholesite/stats 304 in 660ms :: {"totalProducts":0,"lastSync":null,"co…
+✅ Изолированный браузер успешно запущен undefined
+🔐 Начинаем процедуру входа на оптовый сайт... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🌐 Переходим на страницу входа: { url: 'https://opt.booomerangs.ru' }
+🔄 Тестируем подключение к оптовому сайту: https://opt.booomerangs.ru
+🔐 Начинаем процедуру входа на оптовый сайт... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🌐 Переходим на страницу входа: { url: 'https://opt.booomerangs.ru' }
+1:44:03 PM [express] GET /api/wholesite/stats 304 in 654ms :: {"totalProducts":0,"lastSync":null,"co…
+❌ Ошибка при входе на сайт: { name: 'TimeoutError' }
+❌ Синхронизация завершена с ошибками: [
+  'Ошибка входа: Ошибка входа: Navigation timeout of 30000 ms exceeded'
+]
+❌ Ошибка при синхронизации: NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:16651:13) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Expected ":", but found "}".',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: 'JSON data, line 1: ...ода: Navigation timeout of 30000 ms exceeded"}\n' +
+    "unnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556
+let{status:W}=te;if(W===400){let H=await te.json(),Ae=new pe(H.message);for(let xe of Wc)
+                                                      ^
+
+NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:16670:11) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Expected ":", but found "}".',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: 'JSON data, line 1: {"invalid input syntax for type json"}\n' +
+    "unnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+
+Node.js v20.19.3

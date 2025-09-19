@@ -1,0 +1,61 @@
+ Найдена кнопка входа: { selector: 'button[type="submit"]' }
+🔍 Проверяем состояние страницы после входа: {
+  currentUrl: 'https://opt.booomerangs.ru/my-account/',
+  title: "Мой аккаунт — Интернет магазин аксессуаров и одежды ''Booomerangs''",
+  hasContent: true
+}
+❌ Синхронизация завершена с ошибками: [ 'Ошибка входа: Неверные данные для входа' ]
+❌ Ошибка при синхронизации: NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:17360:13) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Token "Ошибка" is invalid.',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "JSON data, line 1: Ошибка...\nunnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556
+let{status:W}=te;if(W===400){let H=await te.json(),Ae=new pe(H.message);for(let xe of Wc)
+                                                      ^
+
+NeonDbError: invalid input syntax for type json
+    at execute (file:///home/runner/workspace/node_modules/@neondatabase/serverless/index.mjs:1556:55)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NeonHttpPreparedQuery.execute (/home/runner/workspace/node_modules/src/neon-http/session.ts:68:18)
+    at async PostgresStorage.updateWholesiteSyncHistory (/home/runner/workspace/server/storage.ts:3642:20)
+    at async <anonymous> (/home/runner/workspace/server/routes.ts:17384:11) {
+  severity: 'ERROR',
+  code: '22P02',
+  detail: 'Token "Критическая" is invalid.',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "JSON data, line 1: Критическая...\nunnamed portal parameter $3 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'jsonfuncs.c',
+  line: '657',
+  routine: 'json_errsave_error',
+  sourceError: undefined
+}
+
+Node.js v20.19.3

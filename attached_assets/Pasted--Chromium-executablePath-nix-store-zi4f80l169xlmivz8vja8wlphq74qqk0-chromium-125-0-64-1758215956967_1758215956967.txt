@@ -1,0 +1,81 @@
+ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🔐 Начинаем процедуру входа на оптовый сайт... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🌐 Переходим на страницу входа: { url: 'https://opt.booomerangs.ru' }
+✅ Найдено поле логина: { selector: 'input[type="email"]' }
+✅ Найдено поле пароля: { selector: 'input[type="password"]' }
+✅ Элементы готовы к взаимодействию undefined
+📍 Прокрутили к элементу логина undefined
+⚠️ Обычный клик не сработал: {
+  selector: 'input[type="email"]',
+  error: 'Node is either not clickable or not an Element'
+}
+✅ JS клик сработал для: { selector: 'input[type="email"]' }
+✅ Логин введен через селектор: { selector: 'input[type="email"]' }
+✅ Обычный клик сработал для пароля: { selector: 'input[type="password"]' }
+✅ Пароль введен через селектор: { selector: 'input[type="password"]' }
+✅ Найдена кнопка входа: { selector: 'button[type="submit"]' }
+✅ Успешный вход на оптовый сайт undefined
+📦 Начинаем парсинг товаров с сайта... undefined
+📦 Начинаем парсинг товаров... { limit: 1 }
+🎯 Специальный парсинг для opt.booomerangs.ru undefined
+✅ Авторизация подтверждена - форма входа отсутствует undefined
+✅ Страница готова к навигации undefined
+🔍 Ищем раздел категорий в навигации... undefined
+⚠️ Раздел категорий не найден в навигации undefined
+⚠️ Форма поиска не найдена undefined
+⚠️ Товары не найдены на странице undefined
+✅ Парсинг товаров завершен: { found: 0 }
+✅ Парсинг товаров завершен: { found: 0, samples: [] }
+✅ Синхронизация завершена успешно: { productsFound: 0 }
+✅ WholesaleAnalysisService: Успешно подключен к оптовому сайту
+🔍 WholesaleAnalysisService: Поиск товаров по запросу "товары"
+🔄 Начинаем полную синхронизацию с оптовым сайтом... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🔐 Начинаем процедуру входа на оптовый сайт... undefined
+🚀 Запуск изолированного Puppeteer браузера... undefined
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🌐 Переходим на страницу входа: { url: 'https://opt.booomerangs.ru' }
+✅ Найдено поле логина: { selector: 'input[type="email"]' }
+✅ Найдено поле пароля: { selector: 'input[type="password"]' }
+✅ Элементы готовы к взаимодействию undefined
+📍 Прокрутили к элементу логина undefined
+⚠️ Обычный клик не сработал: {
+  selector: 'input[type="email"]',
+  error: 'Node is either not clickable or not an Element'
+}
+✅ JS клик сработал для: { selector: 'input[type="email"]' }
+✅ Логин введен через селектор: { selector: 'input[type="email"]' }
+✅ Обычный клик сработал для пароля: { selector: 'input[type="password"]' }
+✅ Пароль введен через селектор: { selector: 'input[type="password"]' }
+✅ Найдена кнопка входа: { selector: 'button[type="submit"]' }
+✅ Успешный вход на оптовый сайт undefined
+📦 Начинаем парсинг товаров с сайта... undefined
+📦 Начинаем парсинг товаров... { limit: 10 }
+🎯 Специальный парсинг для opt.booomerangs.ru undefined
+✅ Авторизация подтверждена - форма входа отсутствует undefined
+✅ Страница готова к навигации undefined
+🔍 Ищем раздел категорий в навигации... undefined
+⚠️ Раздел категорий не найден в навигации undefined
+⚠️ Форма поиска не найдена undefined
+⚠️ Товары не найдены на странице undefined
+✅ Парсинг товаров завершен: { found: 0 }
+🔍 Фильтрация по запросу: { query: 'товары', before: 0, after: 0 }
+✅ Парсинг товаров завершен: { found: 0, samples: [] }
+✅ Синхронизация завершена успешно: { productsFound: 0 }
+⚠️ Не удалось найти товары на оптовом сайте: []
+✅ Найдено 0 товаров по запросу "товары"

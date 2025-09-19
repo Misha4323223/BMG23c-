@@ -1,0 +1,269 @@
+✅ Найден Chromium: {
+  executablePath: '/nix/store/zi4f80l169xlmivz8vja8wlphq74qqk0-chromium-125.0.6422.141/bin/chromium'
+}
+✅ Изолированный браузер успешно запущен undefined
+🌐 Переходим на страницу входа: { url: 'https://opt.booomerangs.ru' }
+✅ Найдено поле логина: { selector: 'input[name="log"]' }
+✅ Найдено поле пароля: { selector: 'input[name="pwd"]' }
+✅ Элементы готовы к взаимодействию undefined
+✅ Логин введен в найденное поле undefined
+✅ Пароль введен в найденное поле undefined
+✅ Найдена кнопка входа: { selector: 'button[type="submit"]' }
+🔍 Проверяем состояние страницы после входа: {
+  currentUrl: 'https://opt.booomerangs.ru/my-account/',
+  title: "Мой аккаунт — Интернет магазин аксессуаров и одежды ''Booomerangs''",
+  hasContent: true
+}
+✅ Успешный вход определен по URL: {
+  currentUrl: 'https://opt.booomerangs.ru/my-account/',
+  pageTitle: "Мой аккаунт — Интернет магазин аксессуаров и одежды ''Booomerangs''"
+}
+📦 Начинаем парсинг товаров с сайта... undefined
+📦 Начинаем парсинг товаров... { limit: 11 }
+🔍 Текущий URL перед парсингом: { currentUrl: 'https://opt.booomerangs.ru/my-account/' }
+🎯 Специальный парсинг для opt.booomerangs.ru undefined
+✅ Авторизация подтверждена - форма входа отсутствует undefined
+✅ Страница готова к навигации undefined
+🔍 Анализируем DOM структуру страницы... undefined
+📊 DOM анализ завершен: {
+  url: 'https://opt.booomerangs.ru/my-account/',
+  title: "Мой аккаунт — Интернет магазин аксессуаров и одежды ''Booomerangs''",
+  linksWithText: [
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/about.php',
+      text: 'О WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/about.php',
+      text: 'О WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/contribute.php',
+      text: 'Принять участие',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/',
+      text: 'WordPress.org',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://wordpress.org/documentation/',
+      text: 'Документация',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://learn.wordpress.org/',
+      text: 'Learn WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/support/forums/',
+      text: 'Поддержка',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/support/forum/requests-and-feedback/',
+      text: 'Обратная связь',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/',
+      text: 'Интернет магазин аксессуаров и одежды…',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/',
+      text: 'Консоль',
+      classes: 'ab-item'
+    }
+  ],
+  formsInfo: [
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: '',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/my-account/',
+      method: 'post',
+      classes: 'elementor-form',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: 'searchform  wd-cat-style-bordered woodmart-ajax-search',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: 'searchform  wd-cat-style-bordered woodmart-ajax-search',
+      inputs: [Array]
+    }
+  ],
+  productElements: [
+    {
+      tagName: 'BODY',
+      classes: 'wp-singular page-template-default page page-id-8382 logged-in admin-bar wp-theme-woodmart theme-woodmart woocommerce-account woocommerce-page woocommerce-dashboard woocommerce-js eio-default wrapper-full-width categories-accordion-on woodmart-ajax-shop-on offcanvas-sidebar-tablet hide-larger-price elementor-default elementor-kit-6 customize-support dialog-body dialog-buttons-body dialog-container dialog-buttons-container e--ua-blink e--ua-chrome e--ua-webkit',
+      text: '/* <![CDATA[ */\n' +
+        '\n' +
+        '\t\t(function() {\n' +
+        "\t\t\tvar request, b = document.body, c = 'className', cs = 'customize"
+    },
+    { tagName: 'A', classes: 'ab-item', text: 'О WordPress' },
+    { tagName: 'A', classes: 'ab-item', text: 'О WordPress' },
+    { tagName: 'A', classes: 'ab-item', text: 'Принять участие' },
+    { tagName: 'A', classes: 'ab-item', text: 'WordPress.org' }
+  ],
+  searchInputs: []
+}
+🔍 Ищем раздел категорий в навигации... undefined
+✅ Найдено меню Каталог: {
+  href: 'https://opt.booomerangs.ru/katalog/',
+  text: '\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\tКаталог\t\t\t\t\t\t\n\t\t\t\t\t',
+  hasDropdown: false
+}
+✅ Найдены товары: { selector: '.product', count: 5 }
+✅ Успешно перешли в каталог с товарами undefined
+🔍 Найдена форма поиска: input[name="s"]
+🔍 Введен поисковый запрос: футболки undefined
+⚠️ Поиск выполнен через Enter, но товары не найдены undefined
+✅ Обнаружены товары с селектором: .product undefined
+✅ Найдены товары на странице: { selector: '.product', count: 6 }
+✅ Парсинг товаров завершен: { found: 0 }
+✅ Парсинг товаров завершен: { found: 0, samples: [] }
+✅ Синхронизация завершена успешно: { productsFound: 0 }
+✅ WholesaleAnalysisService: Успешно подключен к оптовому сайту
+🔍 WholesaleAnalysisService: Поиск товаров по запросу "товары"
+🔄 Начинаем полную синхронизацию с оптовым сайтом... undefined
+✅ Используем существующую авторизованную сессию undefined
+📦 Начинаем парсинг товаров с сайта... undefined
+📦 Начинаем парсинг товаров... { limit: 10 }
+🔍 Текущий URL перед парсингом: {
+  currentUrl: 'https://opt.booomerangs.ru/?s=%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B8'
+}
+🎯 Специальный парсинг для opt.booomerangs.ru undefined
+✅ Авторизация подтверждена - форма входа отсутствует undefined
+✅ Страница готова к навигации undefined
+🔍 Анализируем DOM структуру страницы... undefined
+📊 DOM анализ завершен: {
+  url: 'https://opt.booomerangs.ru/?s=%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B8',
+  title: "Результаты поиска «футболки» — Интернет магазин аксессуаров и одежды ''Booomerangs''",
+  linksWithText: [
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/about.php',
+      text: 'О WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/about.php',
+      text: 'О WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/contribute.php',
+      text: 'Принять участие',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/',
+      text: 'WordPress.org',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://wordpress.org/documentation/',
+      text: 'Документация',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://learn.wordpress.org/',
+      text: 'Learn WordPress',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/support/forums/',
+      text: 'Поддержка',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://ru.wordpress.org/support/forum/requests-and-feedback/',
+      text: 'Обратная связь',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/',
+      text: 'Интернет магазин аксессуаров и одежды…',
+      classes: 'ab-item'
+    },
+    {
+      href: 'https://opt.booomerangs.ru/wp-admin/',
+      text: 'Консоль',
+      classes: 'ab-item'
+    }
+  ],
+  formsInfo: [
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: '',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/?s=%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%BA%D0%B8',
+      method: 'post',
+      classes: 'elementor-form',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: 'searchform  wd-cat-style-bordered woodmart-ajax-search',
+      inputs: [Array]
+    },
+    {
+      action: 'https://opt.booomerangs.ru/',
+      method: 'get',
+      classes: 'searchform  wd-cat-style-bordered woodmart-ajax-search',
+      inputs: [Array]
+    }
+  ],
+  productElements: [
+    {
+      tagName: 'BODY',
+      classes: 'search search-results logged-in admin-bar wp-theme-woodmart theme-woodmart woocommerce-js eio-default wrapper-full-width categories-accordion-on woodmart-archive-blog woodmart-ajax-shop-on offcanvas-sidebar-tablet hide-larger-price elementor-default elementor-kit-6 customize-support dialog-body dialog-buttons-body dialog-container dialog-buttons-container e--ua-blink e--ua-chrome e--ua-webkit',
+      text: '/* <![CDATA[ */\n' +
+        '\n' +
+        '\t\t(function() {\n' +
+        "\t\t\tvar request, b = document.body, c = 'className', cs = 'customize"
+    },
+    { tagName: 'A', classes: 'ab-item', text: 'О WordPress' },
+    { tagName: 'A', classes: 'ab-item', text: 'О WordPress' },
+    { tagName: 'A', classes: 'ab-item', text: 'Принять участие' },
+    { tagName: 'A', classes: 'ab-item', text: 'WordPress.org' }
+  ],
+  searchInputs: []
+}
+🔍 Ищем раздел категорий в навигации... undefined
+✅ Найдено меню Каталог: {
+  href: 'https://opt.booomerangs.ru/katalog/',
+  text: '\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\tКаталог\t\t\t\t\t\t\n\t\t\t\t\t',
+  hasDropdown: false
+}
+✅ Найдены товары: { selector: '.product', count: 5 }
+✅ Успешно перешли в каталог с товарами undefined
+🔍 Найдена форма поиска: input[name="s"]
+🔍 Введен поисковый запрос: футболки undefined
+⚠️ Поиск выполнен через Enter, но товары не найдены undefined
+✅ Обнаружены товары с селектором: .product undefined
+✅ Найдены товары на странице: { selector: '.product', count: 6 }
+✅ Парсинг товаров завершен: { found: 0 }
+🔍 Фильтрация по запросу: { query: 'товары', before: 0, after: 0 }
+✅ Парсинг товаров завершен: { found: 0, samples: [] }
+✅ Синхронизация завершена успешно: { productsFound: 0 }
+⚠️ Не удалось найти товары на оптовом сайте: []
+✅ Найдено 0 товаров по запросу "товары"
